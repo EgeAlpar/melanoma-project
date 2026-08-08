@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Streamlit and local configuration
+.streamlit/secrets.toml
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs, caches, and local runtime artifacts
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Models are intentionally excluded pending provenance, licensing, model-card,
+# privacy, size, and distribution decisions. See README.md.
+best_model_infer.keras
+best_model_infer_savedmodel/
+*.h5
+*.hdf5
+*.tflite
+*.onnx
+
+# Datasets and user uploads must not be published accidentally.
+data/
+dataset/
+datasets/
+uploads/
+

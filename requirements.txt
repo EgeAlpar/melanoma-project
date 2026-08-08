@@ -1,0 +1,5 @@
+streamlit>=1.30,<2
+tensorflow==2.15.0
+numpy>=1.23.5,<2
+Pillow>=9.0
+matplotlib>=3.6
