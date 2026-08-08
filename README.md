@@ -54,16 +54,6 @@ Optional runtime settings are `DEFAULT_THRESHOLD` (default `0.35`) and `MELANOMA
 - Grad-CAM is an explanatory visualization, not evidence of diagnostic correctness.
 - The default debug panel may display local runtime paths and version details; disable it before exposing a public deployment if those details are not appropriate to share.
 
-## Publication checklist
-
-Before making this project public:
-
-1. Document the model's source, training data, evaluation, intended use, limitations, and license in a model card.
-2. Confirm that neither model weights nor training data contain or disclose restricted or personal data.
-3. Choose approved model hosting or release storage and document how deployments obtain the artifacts.
-4. Add an appropriate source-code license and deployment-specific privacy notice.
-5. Run a security and privacy review of the intended hosting environment.
-
 ## License
 
 The source code is available under the [MIT License](LICENSE). Model artifacts and datasets are not covered by this source-code license unless their respective owners explicitly state otherwise.
